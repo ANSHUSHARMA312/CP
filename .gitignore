@@ -1,0 +1,10 @@
+# executables
+*.exe
+*.out
+*.a
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
